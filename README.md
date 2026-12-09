@@ -289,13 +289,19 @@ The dashboard was successfully tested in the local development environment.
 
 ![Historical Trends and Readings](screenshots/07b-dashboard-historical-table.png)
 
+
 ### 9.5 Azure Dashboard
 
 The dashboard was successfully deployed to Azure App Service and retrieved aggregated sensor data from Cosmos DB.
 
+Historical charts display sensor data from the last hour.
+
 ![Azure Dashboard](screenshots/08-dashboard-azure.png)
 
-![Azure Dashboard Historical Data](screenshots/08b-dashboard-azure-historical-table.png)
+![Azure Dashboard Historical Charts](screenshots/08b-dashboard-azure-historical-table.png)
+
+![Azure Dashboard Recent Sensor Readings](screenshots/08c-dashboard-azure-table.png)
+
 
 ### 9.6 System Performance Observations
 

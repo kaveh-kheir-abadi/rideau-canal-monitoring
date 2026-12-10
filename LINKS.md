@@ -27,4 +27,4 @@
 ## Deployment Links
 
 - **Live Dashboard:** https://rideau-canal-dashboard-kaveh-a8hydtbfecetbvb7.belgiumcentral-01.azurewebsites.net
-- **Video Demo:** To be added after recording.
+- **Video Link:** https://youtu.be/noeLI1t5prY

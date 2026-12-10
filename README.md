@@ -220,7 +220,7 @@ The video demonstration covers:
 - Code walkthrough
 - Technical challenges and solutions
 
-**Video Link:** To be added after recording.
+**Video Link:** https://youtu.be/noeLI1t5prY
 
 ## 8. Setup Instructions
 

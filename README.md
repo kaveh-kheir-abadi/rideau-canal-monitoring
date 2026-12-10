@@ -210,7 +210,7 @@ Additional submission links are available in [LINKS.md](LINKS.md).
 ## 7. Video Demonstration
 
 The video demonstration covers:
-
+[Watch the Final Project Video Demonstration](https://youtu.be/noeLI1t5prY)
 - Project overview
 - System architecture
 - Sensor simulation
